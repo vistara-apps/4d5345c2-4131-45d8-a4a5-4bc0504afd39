@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "Token Remix Navigator",
+    "subtitle": "Built with Zara",
+    "description": "Token Remix Navigator is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://4d5345c2413145d8a4a54bc0504afd39-9aua.vercel.app",
+    "splashImageUrl": "https://4d5345c2413145d8a4a54bc0504afd39-9aua.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://4d5345c2413145d8a4a54bc0504afd39-9aua.vercel.app/image.png",
+    "tagline": "Token Remix Navigator",
+    "screenshotUrls": [
+      "https://4d5345c2413145d8a4a54bc0504afd39-9aua.vercel.app/screenshot.png",
+      "https://4d5345c2413145d8a4a54bc0504afd39-9aua.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://4d5345c2413145d8a4a54bc0504afd39-9aua.vercel.app/api/webhook"
+  }
+}
