@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  
+  body {
+    @apply bg-navy-dark text-white;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-navy-medium bg-opacity-80 backdrop-blur-sm border border-blue-bright border-opacity-20 rounded-lg;
+  }
+  
+  .glow-border {
+    @apply border border-blue-bright shadow-glow;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-blue-bright to-blue-glow text-white px-6 py-3 rounded-lg font-medium hover:from-blue-600 hover:to-blue-400 transition-all duration-200 shadow-lg hover:shadow-xl;
+  }
+  
+  .btn-secondary {
+    @apply bg-navy-light text-blue-glow border border-blue-bright border-opacity-30 px-6 py-3 rounded-lg font-medium hover:bg-navy-medium hover:border-opacity-50 transition-all duration-200;
+  }
+  
+  .metric-card {
+    @apply glass-card p-4 hover:bg-opacity-15 transition-all duration-200;
+  }
+  
+  .nav-item {
+    @apply flex items-center gap-3 px-4 py-3 rounded-lg text-gray-300 hover:text-white hover:bg-navy-light transition-all duration-200;
+  }
+  
+  .nav-item.active {
+    @apply text-white bg-blue-bright bg-opacity-20 border-l-2 border-blue-bright;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-blue-bright to-blue-glow bg-clip-text text-transparent;
+  }
+  
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
